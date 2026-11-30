@@ -193,6 +193,11 @@ main {
   border-radius: 5px;
 }
 
+.van-tile a {
+  text-decoration: none;
+  color: inherit;
+}
+
 .van-info {
   display: flex;
   justify-content: space-between;
