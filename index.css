@@ -168,7 +168,77 @@ main {
   margin: 0 0 24px;
 }
 
-/* Tablet */
+/* Vans list */
+.van-list-container {
+  padding: 36px var(--gutter) 50px;
+}
+
+.van-list-container h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 24px;
+}
+
+.van-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 36px 20px;
+}
+
+.van-tile img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.van-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.van-info h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.van-info p {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+}
+
+.van-info span {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.van-type {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 18px;
+  border-radius: 5px;
+  color: #ffead0;
+  font-style: normal;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.van-type.simple {
+  background-color: #e17654;
+}
+.van-type.rugged {
+  background-color: #115e59;
+}
+.van-type.luxury {
+  background-color: #161616;
+}
+
 @media (min-width: 768px) {
   :root {
     --gutter: max(40px, calc((100% - 1000px) / 2));
@@ -231,9 +301,13 @@ main {
   .about-page-cta h2 {
     font-size: 2rem;
   }
+
+  .van-list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px 30px;
+  }
 }
 
-/* Desktop */
 @media (min-width: 1200px) {
   .home-hero {
     min-height: 640px;
@@ -256,5 +330,9 @@ main {
   .about-page-content h1 {
     font-size: 3.25rem;
     max-width: 800px;
+  }
+
+  .van-list {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
