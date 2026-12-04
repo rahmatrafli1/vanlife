@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import Layout from "../components/Layout";
 
 function Vans() {
   const [vans, setVans] = useState([]);
@@ -31,12 +30,10 @@ function Vans() {
   ));
 
   return (
-    <Layout>
-      <div className="van-list-container">
-        <h1>Explore our van options</h1>
-        <div className="van-list">{vanElements}</div>
-      </div>
-    </Layout>
+    <div className="van-list-container">
+      <h1>Explore our van options</h1>
+      <div className="van-list">{vanElements}</div>
+    </div>
   );
 }
 
