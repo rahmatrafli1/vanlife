@@ -1,6 +1,6 @@
 import Layout from "../components/Layout";
 import { Link } from "react-router-dom";
-import BgLink from "../../assets/images/about_hero.png";
+import BgLink from "../assets/images/about_hero.png";
 
 function About() {
   return (
