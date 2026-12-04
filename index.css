@@ -244,6 +244,67 @@ main {
   background-color: #161616;
 }
 
+/* Van detail */
+.van-detail-container {
+  flex: 1;
+  background-color: #fff7ed;
+  padding: 10px var(--gutter) 50px;
+}
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 20px 0 30px;
+  color: #201f1d;
+}
+
+.back-button-text {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+
+.van-detail img {
+  display: block;
+  width: 100%;
+  border-radius: 5px;
+}
+
+.van-detail .van-type {
+  margin-top: 28px;
+}
+
+.van-detail h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 24px 0 8px;
+}
+
+.van-price {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.van-price span {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.van-detail p {
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.van-detail .btn {
+  margin-top: 24px;
+  border: none;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
 @media (min-width: 768px) {
   :root {
     --gutter: max(40px, calc((100% - 1000px) / 2));
