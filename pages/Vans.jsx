@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import Layout from "../Layout";
+import Layout from "../components/Layout";
 
 function Vans() {
   const [vans, setVans] = useState([]);

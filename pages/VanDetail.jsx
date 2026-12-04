@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import Layout from "../Layout";
+import Layout from "../components/Layout";
 import { Link, useParams } from "react-router-dom";
 
 function VanDetail() {

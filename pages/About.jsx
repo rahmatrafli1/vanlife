@@ -1,4 +1,4 @@
-import Layout from "../Layout";
+import Layout from "../components/Layout";
 import { Link } from "react-router-dom";
 import BgLink from "../../assets/images/about_hero.png";
 
