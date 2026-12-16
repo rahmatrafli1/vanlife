@@ -8,6 +8,12 @@ function Header() {
       </Link>
       <nav>
         <NavLink
+          to="/host"
+          className={({ isActive }) => (isActive ? "active-link" : null)}
+        >
+          Host
+        </NavLink>
+        <NavLink
           to="/about"
           className={({ isActive }) => (isActive ? "active-link" : null)}
         >
