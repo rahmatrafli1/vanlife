@@ -74,6 +74,27 @@ main {
   text-underline-offset: 4px;
 }
 
+/* Host */
+.host-nav {
+  background-color: #fff7ed;
+  padding: 0 var(--gutter) 20px;
+  display: flex;
+  gap: 26px;
+}
+
+.host-nav a {
+  color: #4d4d4d;
+  font-weight: 500;
+}
+
+.host-nav a:hover,
+.host-nav a.active-link {
+  color: #161616;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 /* Footer */
 .site-footer {
   background-color: #252525;
