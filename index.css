@@ -70,8 +70,10 @@ main {
 }
 
 .site-header nav a.active-link {
+  font-weight: bold;
   text-decoration: underline;
   text-underline-offset: 4px;
+  color: #161616;
 }
 
 /* Host */
