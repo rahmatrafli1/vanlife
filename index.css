@@ -89,12 +89,18 @@ main {
   font-weight: 500;
 }
 
-.host-nav a:hover,
-.host-nav a.active-link {
+.host-nav a:hover {
   color: #161616;
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+.host-nav a.active-link {
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: #161616;
 }
 
 /* Footer */
