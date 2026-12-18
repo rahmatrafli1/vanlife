@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
-import { Link, Outlet, useParams } from "react-router-dom";
+import { Link, NavLink, Outlet, useParams } from "react-router-dom";
+
+const linkClass = ({ isActive }) => (isActive ? "active-link" : null);
 
 function HostVanDetail() {
   const { id } = useParams();
@@ -28,6 +30,19 @@ function HostVanDetail() {
               <h4>${van.price}/day</h4>
             </div>
           </div>
+
+          <nav className="host-van-detail-nav">
+            <NavLink to="." end className={linkClass}>
+              Details
+            </NavLink>
+            <NavLink to="pricing" className={linkClass}>
+              Pricing
+            </NavLink>
+            <NavLink to="photos" className={linkClass}>
+              Photos
+            </NavLink>
+          </nav>
+
           <Outlet />
         </div>
       ) : (

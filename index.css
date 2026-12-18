@@ -211,6 +211,29 @@ section:has(> .host-vans-title) {
   font-weight: 500;
 }
 
+.host-van-detail-nav {
+  display: flex;
+  gap: 24px;
+  margin: 24px 0 20px;
+}
+
+.host-van-detail-nav a {
+  color: #4d4d4d;
+}
+
+.host-van-detail-nav a:hover {
+  color: #161616;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.host-van-detail-nav a.active-link {
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: #161616;
+}
+
 /* Footer */
 .site-footer {
   background-color: #252525;
