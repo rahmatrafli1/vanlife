@@ -103,6 +103,59 @@ main {
   color: #161616;
 }
 
+/* Host vans */
+section:has(> .host-vans-title) {
+  flex: 1;
+  background-color: #fff7ed;
+  padding: 0 var(--gutter) 50px;
+}
+
+.host-vans-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+  padding: 20px 0 28px;
+}
+
+.host-vans-list > section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.host-van-link-wrapper {
+  display: block;
+}
+
+.host-van-single {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background-color: #fff;
+  border-radius: 5px;
+}
+
+.host-van-single img {
+  display: block;
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.host-van-info h3 {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.host-van-info p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #4d4d4d;
+}
+
 /* Footer */
 .site-footer {
   background-color: #252525;
