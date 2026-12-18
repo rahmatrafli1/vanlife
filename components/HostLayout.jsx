@@ -12,6 +12,9 @@ function HostLayout() {
         <NavLink to="/host/income" className={linkClass}>
           Income
         </NavLink>
+        <NavLink to="/host/vans" className={linkClass}>
+          Vans
+        </NavLink>
         <NavLink to="/host/reviews" className={linkClass}>
           Reviews
         </NavLink>
