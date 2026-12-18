@@ -234,6 +234,34 @@ section:has(> .host-vans-title) {
   color: #161616;
 }
 
+.host-van-detail-info h4 {
+  margin: 0 0 12px;
+  font-weight: 700;
+}
+
+.host-van-detail-info h4 span {
+  font-weight: 400;
+}
+
+.host-van-price {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.host-van-price span {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.host-van-detail-layout-container .host-van-detail-image {
+  display: block;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
 /* Footer */
 .site-footer {
   background-color: #252525;

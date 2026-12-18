@@ -1,5 +1,13 @@
+import { useOutletContext } from "react-router-dom";
+
 function HostVanPricing() {
-  return <h2>Pricing view here</h2>;
+  const { van } = useOutletContext();
+
+  return (
+    <h3 className="host-van-price">
+      ${van.price}.00<span>/day</span>
+    </h3>
+  );
 }
 
 export default HostVanPricing;

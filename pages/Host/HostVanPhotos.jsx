@@ -1,5 +1,15 @@
+import { useOutletContext } from "react-router-dom";
+
 function HostVanPhotos() {
-  return <h2>Photos view here</h2>;
+  const { van } = useOutletContext();
+
+  return (
+    <img
+      src={van.imageUrl}
+      alt={`Photo of ${van.name}`}
+      className="host-van-detail-image"
+    />
+  );
 }
 
 export default HostVanPhotos;
