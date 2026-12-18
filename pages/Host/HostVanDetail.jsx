@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, Outlet, useParams } from "react-router-dom";
 
 function HostVanDetail() {
   const { id } = useParams();
@@ -13,7 +13,7 @@ function HostVanDetail() {
 
   return (
     <section className="host-van-detail-container">
-      <Link to=".." relative="path" className="back-button">
+      <Link to="/host/vans" className="back-button">
         <span aria-hidden="true">&larr;</span>
         <span className="back-button-text">Back to all vans</span>
       </Link>
@@ -28,6 +28,7 @@ function HostVanDetail() {
               <h4>${van.price}/day</h4>
             </div>
           </div>
+          <Outlet />
         </div>
       ) : (
         <h2>Loading...</h2>
