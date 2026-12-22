@@ -367,6 +367,25 @@ section:has(> .host-vans-title) {
   margin: 0 0 24px;
 }
 
+.van-list-filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.van-list-filter-buttons .van-type {
+  margin-top: 0;
+}
+
+.van-type.clear-filters {
+  background: none;
+  color: #4d4d4d;
+  text-decoration: underline;
+  padding: 8px 0;
+}
+
 .van-list {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
