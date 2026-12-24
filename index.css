@@ -377,6 +377,11 @@ section:has(> .host-vans-title) {
 
 .van-list-filter-buttons .van-type {
   margin-top: 0;
+  border: none;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.2;
+  cursor: pointer;
 }
 
 .van-type.clear-filters {
