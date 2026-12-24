@@ -384,6 +384,34 @@ section:has(> .host-vans-title) {
   cursor: pointer;
 }
 
+/* Default filter button look */
+.van-list-filter-buttons .van-type:not(.clear-filters) {
+  background-color: #ffead0;
+  color: #4d4d4d;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+
+/* Hover or selected: use each type's own colour */
+.van-list-filter-buttons .van-type.simple:hover,
+.van-list-filter-buttons .van-type.simple.selected {
+  background-color: #e17654;
+  color: #ffead0;
+}
+
+.van-list-filter-buttons .van-type.rugged:hover,
+.van-list-filter-buttons .van-type.rugged.selected {
+  background-color: #115e59;
+  color: #ffead0;
+}
+
+.van-list-filter-buttons .van-type.luxury:hover,
+.van-list-filter-buttons .van-type.luxury.selected {
+  background-color: #161616;
+  color: #ffead0;
+}
+
 .van-type.clear-filters {
   background: none;
   color: #4d4d4d;
